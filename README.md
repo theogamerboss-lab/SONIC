@@ -1,3 +1,4 @@
-a Sonic.exe fangame: SONIC
-It is good,not seriosly,
-made with AI
+# SONIC
+
+A Sonic.exe fangame.
+It is good, not serious. Made with AI.
